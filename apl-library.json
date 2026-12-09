@@ -1,20 +1,20 @@
 {
-  "name": "attrdict3",
-  "package": "attrdict3",
-  "version": "1.0.0",
-  "title": "مكتبة attrdict3 — مكتبة attrdict للغة APL للغة APL",
-  "description": "مكتبة attrdict للغة APL. كلمات عربية للغة APL تلف حزمة attrdict.",
-  "entry": "attrdict3_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "attrdict3"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "attrdict3"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-attrdict3"
+ "name": "attrdict3",
+ "package": "attrdict3",
+ "version": "1.0.0",
+ "title": "مكتبة attrdict3 للغة APL",
+ "description": "مكتبة attrdict للغة APL. كلمات عربية للغة APL تلف حزمة attrdict.",
+ "entry": "attrdict3_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "attrdict3"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "attrdict3"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-attrdict3"
 }
